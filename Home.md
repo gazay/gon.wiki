@@ -1,1 +1,15 @@
-Welcome to the gon wiki!
+### Configuration
+
+  * [Installation](https://github.com/gazay/gon/wiki/Installation)
+
+  * [Options](https://github.com/gazay/gon/wiki/Options)
+
+### Usage
+
+  * [Example](https://github.com/gazay/gon/wiki/Usage-example)
+
+  * [Rabl](https://github.com/gazay/gon/wiki/Usage-with-rabl)
+
+  * [Jbuilder](https://github.com/gazay/gon/wiki/Usage-with-jbuilder)
+
+  * [gon.global](https://github.com/gazay/gon/wiki/Usage-gon-global)
