@@ -56,7 +56,7 @@ To initialize window.gon = {}; on each request:
   ...
 ```
 
-In js you don't have to check presentness of gon object:
+Result: (presentness of gon object no longer must be checked)
 
 ``` js
 window.gon // => {} if there was no data for current request
