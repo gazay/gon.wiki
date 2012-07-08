@@ -1,4 +1,4 @@
-1. Place include tag in html head
+1) Place include tag in html head
 
 `app/views/layouts/application.html.erb`
 
@@ -10,7 +10,7 @@
   ...
 ```
 
-2. Assign variables in controller
+2) Assign variables in controller
 
 ``` ruby
 @your_int = 123
@@ -28,7 +28,7 @@ gon.your_array # > [1, 2, 123]
 gon.clear # gon.all_variables now is {}
 ```
 
-3. Access the variables from js file
+3) Access the variables from js file
 
 ``` js
 alert(gon.your_int)
