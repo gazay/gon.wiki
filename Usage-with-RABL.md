@@ -38,7 +38,7 @@ def index
 end
 ```
 
-If RABL template is in different directory:
+If RABL template is in a different directory:
 
 `app/controllers/posts_controller.rb#index`
 
@@ -62,7 +62,7 @@ alert(gon.posts[0].post.body)
 ```
 NOTE: Remember to include_gon tag in your html head area. Read more about this in the common usage section.
 
-### Notes on aliases in RABL
+### Aliases in RABL
 
 If you don't use alias in Rabl template:
 
