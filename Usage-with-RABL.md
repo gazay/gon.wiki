@@ -8,7 +8,7 @@ Add RABL to the Gemfile before requiring gon, as gon checks the Rabl constant.
 
 `Gemfile`
 
-``` ruby
+```ruby
 gem 'rabl'
 ...
 gem 'gon'
