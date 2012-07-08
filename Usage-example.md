@@ -37,4 +37,4 @@ alert(gon.your_array)
 alert(gon.your_hash)
 ```
 
-For an excellent screencast of gon in action, check out Ryan Bates' Railscast ["Passing data to Javascript"](http://railscasts.com/episodes/324-passing-data-to-javascript)
+For an excellent screencast of gon in action, check out Ryan Bates' Railscast ["Passing Data to Javascript"](http://railscasts.com/episodes/324-passing-data-to-javascript)
