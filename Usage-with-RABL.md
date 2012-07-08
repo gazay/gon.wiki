@@ -2,7 +2,9 @@ With gon, variables can assign logic to templates with [RABL](https://github.com
 
 The following example involves passing a 'Post' model with attributes :title and :body to a js variable.
 
-#### 1. Add RABL to the Gemfile before requiring gon, as gon checks the Rabl constant. ####
+#### 1. Add gon and RABL to Gemfile ####
+
+Add RABL to the Gemfile before requiring gon, as gon checks the Rabl constant.
 
 `Gemfile`
 
