@@ -76,7 +76,7 @@ You can initialize script tag with type="text/javascript"
   ...
 ```
 
-As result of `include_gon` method you'll get:
+Result:
 
 ``` html
 <script type='text/javascript'>window.gon=...</script>
@@ -86,7 +86,7 @@ As result of `include_gon` method you'll get:
 
 ### :need_tag => false
 
-You can get json without script tag (kudos to @afa):
+To pull json without script tag (kudos to @afa):
 
 ``` erb
 <head>
@@ -96,7 +96,7 @@ You can get json without script tag (kudos to @afa):
   ...
 ```
 
-As result of `include_gon` method you'll get:
+Result:
 
 ``` html
 window.gon=...
