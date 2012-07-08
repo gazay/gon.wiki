@@ -10,4 +10,6 @@ If running Rails v2, place the following in `config/environment.rb` and run `$ r
 config.gem 'gon', :version => '3.0.5'
 ```
 
-If manually installing gon gem: `$ gem install gon`
+If manually installing gon gem run the following: 
+
+`$ gem install gon`
