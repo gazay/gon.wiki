@@ -1,6 +1,6 @@
 ### :camel_case => true
 
-To camelize your variables in js you can use:
+To camelize variables:
 
 ``` erb
 <head>
@@ -10,7 +10,7 @@ To camelize your variables in js you can use:
   ...
 ```
 
-In your js file you will get variables with camelize after that:
+Result:
 
 ``` js
 alert(gon.yourInt)
@@ -23,7 +23,7 @@ alert(gon.yourHash)
 
 ### :namespace => 'newNamespace'
 
-You can change the namespace of the variables:
+To change the namespace of variables:
 
 ``` erb
 <head>
@@ -33,7 +33,7 @@ You can change the namespace of the variables:
   ...
 ```
 
-In js you'll get you variables in custom namespace:
+Result:
 
 ``` js
 alert(customNamespace.your_int)
@@ -46,7 +46,7 @@ alert(customNamespace.your_hash)
 
 ### :init => true
 
-You can initialize window.gon = {}; on each request
+To initialize window.gon = {}; on each request:
 
 ``` erb
 <head>
