@@ -36,3 +36,5 @@ alert(gon.your_other_int)
 alert(gon.your_array)
 alert(gon.your_hash)
 ```
+
+For an excellent screencast of gon in action, check out Ryan Bate's Railscast ["Passing data to Javascript"](http://railscasts.com/episodes/324-passing-data-to-javascript)
