@@ -28,7 +28,7 @@ gon.your_array # > [1, 2, 123]
 gon.clear # gon.all_variables now is {}
 ```
 
-Access the variables from js file
+3. Access the variables from js file
 
 ``` js
 alert(gon.your_int)
