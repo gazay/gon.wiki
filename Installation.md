@@ -1,5 +1,4 @@
-
-Puts this line into `Gemfile` then run `$ bundle`:
+Place the following line in `Gemfile` and run `$ bundle`:
 
 ``` ruby
 gem 'gon', '3.0.5'
