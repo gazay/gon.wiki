@@ -1,12 +1,13 @@
 Use gon with [Jbuilder](https://github.com/rails/jbuilder) as with [Rabl](https://guthub.com/nesquena/rabl):
 
-  0. Add jbuilder to your Gemfile (because of it depends on
-     ActiveSuppurt '~> 3.0.0')
+  0. Add Jbuilder to the Gemfile before requiring gon, as gon checks the Jbuilder constant.
 
     `Gemfile`
 
-    ``` ruby
+    ```ruby
     gem 'jbuilder'
+    ...
+    gem 'gon'
     ```
 
   1. Create Jbuilder template.
