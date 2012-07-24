@@ -35,7 +35,7 @@ Simple example which allows you renew count of users each second on page without
    ``` erb
    ...
    <div id='users-counter'>
-     <%= @users %>
+     <%= @users_count %>
    </div>
    ...
    <a href='#' id='stop-renewing'>
