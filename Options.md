@@ -1,3 +1,9 @@
+### :watch => true
+
+[How-to watch and renew variables](https://github.com/gazay/gon/wiki/Usage-gon-watch)
+
+***
+
 ### :camel_case => true
 
 To camelize variables:
