@@ -58,12 +58,12 @@ Simple example which allows you renew count of users each second on page without
    `app/assets/javascripts/home.js.coffee`
 
    ``` coffee
-   renew_users = (count) ->
+   renewUsers = (count) ->
      $('#users-counter').text(count)
 
-   gon.watch('users_count', interval: 1000, renew_users)
+   gon.watch('users_count', interval: 1000, renewUsers)
 
    $('#stop-renewing').click ->
-     gon.unwatch('users_count', renew_users)
+     gon.unwatch('users_count', renewUsers)
      return false
    ```
