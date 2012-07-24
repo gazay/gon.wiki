@@ -6,6 +6,7 @@ Simple example which allows you renew count of users each second on page without
 1. Instead of just `gon.variable_name` you should use `gon.watch.variable_name`:
 
    `app/controllers/home_controller.rb`
+
    ``` ruby
    def index
      @users_count = User.count
@@ -16,6 +17,7 @@ Simple example which allows you renew count of users each second on page without
 2. You should pass option `:watch => true` to `include_gon` helper:
 
    `app/views/layouts/application.html.erb`
+
    ``` erb
    <head>
      <title>some title</title>
@@ -27,6 +29,7 @@ Simple example which allows you renew count of users each second on page without
 3. Part of your index page where displayed count of users:
 
    `app/views/home/index.html.erb`
+
    ``` erb
    ...
    <div id='users-counter'>
@@ -53,6 +56,7 @@ Simple example which allows you renew count of users each second on page without
    * `callback` - function, which will be called with data from success ajax response. It is identifier for cycle in case when you use option `interval` and want to stop this cycle after a while. Or when you want to renew one variable with different options.
 
    `app/assets/javascripts/home.js.coffee`
+
    ``` coffee
    renew_users = (count) ->
      $('#users-counter').text(count)
