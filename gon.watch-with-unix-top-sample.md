@@ -1,5 +1,7 @@
 Fun sample how you easily can display on web page your servers `top` in real time:
 
+![top sample](https://github.com/gazay/gon/raw/master/doc/top_sample.png)
+
 `app/controllers/home_controller.rb`
 ``` ruby
 def top
