@@ -13,3 +13,5 @@
   * [Jbuilder](https://github.com/gazay/gon/wiki/Usage-with-jbuilder)
 
   * [gon.global](https://github.com/gazay/gon/wiki/Usage-gon-global)
+
+  * [gon.watch](https://github.com/gazay/gon/wiki/Usage-gon-watch)
