@@ -38,7 +38,7 @@ Now you can use partials in jbuilder:
 `app/views/posts/index.json.jbuilder`
 
 ``` jbuilder
-json.partial! 'app/views/posts/_part.json.jbuilder', :comments => @posts[0].comments
+json.partial! 'posts/part', :comments => @posts[0].comments
 ```
 
 `app/views/posts/_part.json.jbuilder`
