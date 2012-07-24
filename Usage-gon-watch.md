@@ -1,6 +1,8 @@
 New feature `gon.watch` allows you to renew your gon variable data through ajax super easy!
 The idea is in calling your action for using your controller logic, where you added watched variable, but render only needed value of needed variable.
 
+Fun samples without details: [unix top](https://github.com/gazay/gon/wiki/gon.watch-with-unix-top-sample)
+
 Simple example which allows you renew count of users each second on page without reloading:
 
 1. Instead of just `gon.variable_name` you should use `gon.watch.variable_name`:
