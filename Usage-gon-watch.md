@@ -1,4 +1,4 @@
-Use of gon.watched allows you to render data in your variable without reloading of a page. This functionality can be used to refresh data with cycle with n-seconds periods or just once, when it's is called by some action.
+Use of gon.watched allows you to render data in your variable without reloading of a page. This functionality can be used to refresh data with cycle with n-milliseconds periods or just once, when it's is called by some action.
 
 Fun samples without details: [unix top](https://github.com/gazay/gon/wiki/gon.watch-with-unix-top-sample)
 
