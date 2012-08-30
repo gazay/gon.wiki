@@ -11,7 +11,7 @@ I would also like to show you a  simple example, which would renew count of use
    ``` ruby
    def index
      @users_count = User.count
-     gon.watch.users_count = @users
+     gon.watch.users_count = @users_count
    end
    ```
 
