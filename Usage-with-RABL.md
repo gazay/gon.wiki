@@ -16,9 +16,10 @@ gem 'gon'
 
 #### 2. Create a RABL template ####
 
-For rails version < 3.2 you should name your template file with json extension: `app/views/posts/index.json.rabl`
+For Rails 3.2 name your template file: `app/views/posts/index.rabl`
 
-`app/views/posts/index.rabl`
+For Rails <3.2 name your template file with a json extension: `app/views/posts/index.json.rabl`
+
 
 ``` rabl
 collection @posts => 'posts'
@@ -47,7 +48,7 @@ If RABL template is in a different directory:
 ``` ruby
 def index
     @posts = Post.all # Rabl works with instance variables of controller
-    gon.rabl "app/views/posts/show.rabl", as: "posts" # in rails version 3.2 it should be with json extension: show.json.rabl
+    gon.rabl "app/views/posts/show.rabl", as: "posts" # in Rails versions <3.2 it should be: show.json.rabl
       
     # Remaining controller logic
 end
