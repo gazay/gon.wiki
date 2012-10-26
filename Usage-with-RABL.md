@@ -91,3 +91,26 @@ gon mapping method:
 
 gon.rabl :as => 'alias'
 ```
+
+### Locals
+
+You can pass `locals` option to `gon.rabl`:
+
+`app/controllers/posts_controller.rb#index`
+
+``` ruby
+def index
+    @posts = Post.all # Rabl works with instance variables of controller
+    gon.rabl as: 'posts'
+    gon.rabl locals: { posts: Post.where(category: 'News') }, as: 'news'
+      
+    # Remaining controller logic
+end
+```
+
+After that you can access from JS both collections:
+
+``` js
+alert(gon.posts)
+alert(gon.news)
+```
