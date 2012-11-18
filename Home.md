@@ -16,4 +16,4 @@
 
   * [gon.watch](https://github.com/gazay/gon/wiki/Usage-gon-watch)
 
-  * [gon.rabl with backbone.js](https://github.com/gazay/gon/wiki/Usage-gon-rabl-with-backbone-js)
+  * [gon.rabl with Backbone.js](https://github.com/gazay/gon/wiki/Usage-gon.rabl-with-Backbone.js)
