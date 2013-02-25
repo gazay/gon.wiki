@@ -1,4 +1,3 @@
-
 #### Why
 **Backbone.js** relieved rails' controller by rending templates in javascript. Rails then become more backend oriented providing data interface in JSON. 
 
@@ -59,4 +58,4 @@ instead of
 gon.user = { username: "john doe", gender: "male" }
 ```
 
-This example provided by [@hzyh64160](https://github.com/hzyh64160)
+This example provided by [@hzyh64160](https://github.com/yujingz)
