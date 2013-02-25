@@ -58,4 +58,4 @@ instead of
 gon.user = { username: "john doe", gender: "male" }
 ```
 
-This example provided by [@hzyh64160](https://github.com/yujingz)
+This example provided by [@yujingz](https://github.com/yujingz)
