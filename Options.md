@@ -42,10 +42,10 @@ To change the namespace of variables:
 Result:
 
 ``` js
-alert(customNamespace.your_int)
-alert(customNamespace.your_other_int)
-alert(customNamespace.your_array)
-alert(customNamespace.your_hash)
+alert(serverExports.your_int)
+alert(serverExports.your_other_int)
+alert(serverExports.your_array)
+alert(serverExports.your_hash)
 ```
 
 ***
@@ -85,7 +85,7 @@ You can initialize script tag with type="text/javascript"
 Result:
 
 ``` html
-<script type='text/javascript'>window.gon=...</script>
+<script type="text/javascript">window.gon=...</script>
 ```
 
 ***
