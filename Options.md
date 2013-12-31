@@ -58,7 +58,6 @@ To initialize window.gon = {}; on each request:
 <head>
   <title>some title</title>
   <%= include_gon(:init => true) %>
-  <!-- include your action js code with 'serverExports' namespace -->
   ...
 ```
 
