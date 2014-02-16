@@ -15,7 +15,7 @@ I would also like to show you a  simple example, which would renew count of use
    end
    ```
 
-2. You can pass option `:watch => true` to `include_gon` helper:
+2. OPTIONAL: if you want to be explicit, you can pass option `:watch => true` to `include_gon` helper (but it is not required as it is automatically detected when you use `gon.watch` in your controllers) :
 
    `app/views/layouts/application.html.erb`
 
@@ -26,8 +26,6 @@ I would also like to show you a  simple example, which would renew count of use
      <!-- include your action js code -->
      ...
    ```
-
-But you don't _need_ to, this is automatically detected when you use `gon.watch` in your controllers.
 
 3. Part of your index page displaying count of users:
 
