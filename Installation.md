@@ -1,7 +1,7 @@
 If running Rails v3, place the following line in `Gemfile` and run `$ bundle`:
 
 ``` ruby
-gem 'gon', '3.0.5'
+gem 'gon'
 ```
 
 If running Rails v2, place the following in `config/environment.rb` and run `$ rake gems:install`:
