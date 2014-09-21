@@ -27,6 +27,25 @@ alert(gon.yourHash)
 
 ***
 
+### :camel_depth => :recursive or :camel_depth => my_int
+
+To control depth of the camelizing:
+
+``` erb
+<head>
+  <title>some title</title>
+  <%= include_gon(:camel_case => true, :camel_depth => 2) %>
+  ...
+```
+
+Result:
+
+``` js
+alert(gon.testHash.testDepthOne.test_depth_two);
+```
+
+***
+
 ### :namespace => 'newNamespace'
 
 To change the namespace of variables:
