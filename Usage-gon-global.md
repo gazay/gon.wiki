@@ -5,7 +5,7 @@ It's as simple as writing `gon.global` instead of `gon` and the variable will no
 `config/initializers/some_initializer.rb (or any file that can reach Gon constant`)
 
 ```ruby
-Gon.global.variable = 'Some data'
+gon.global.variable = 'Some data'
 ```
 
 `in some js which can reach window.gon variable`
