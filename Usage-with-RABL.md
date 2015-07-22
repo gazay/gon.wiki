@@ -48,7 +48,7 @@ If RABL template is in a different directory:
 ``` ruby
 def index
     @posts = Post.all # Rabl works with instance variables of controller
-    gon.rabl "app/views/posts/show.rabl", as: "posts" # in Rails versions <3.2 it should be: show.json.rabl
+    gon.rabl :template => "app/views/posts/show.rabl", as: "posts" # in Rails versions <3.2 it should be: show.json.rabl
       
     # Remaining controller logic
 end
