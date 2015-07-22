@@ -1,4 +1,4 @@
-If running Rails v3, place the following line in `Gemfile` and run `$ bundle`:
+If running Rails v3 or above, place the following line in `Gemfile` and run `$ bundle`:
 
 ``` ruby
 gem 'gon'
