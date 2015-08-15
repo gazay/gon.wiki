@@ -1,10 +1,10 @@
-### :watch => true
+### :watch => false
 
 [How-to watch and renew variables](https://github.com/gazay/gon/wiki/Usage-gon-watch)
 
 ***
 
-### :camel_case => true
+### :camel_case => false
 
 To camelize variables:
 
@@ -108,7 +108,7 @@ Result:
 
 ***
 
-### :need_tag => false
+### :need_tag => true
 
 To pull json without script tag (kudos to @afa):
 
