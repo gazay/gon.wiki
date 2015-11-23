@@ -17,3 +17,7 @@
   * [gon.watch](https://github.com/gazay/gon/wiki/Usage-gon-watch)
 
   * [gon.rabl with Backbone.js](https://github.com/gazay/gon/wiki/Usage-gon.rabl-with-Backbone.js)
+
+### Testing
+
+* [RSpec](https://github.com/gazay/gon/wiki/Testing-with-RSpec)
