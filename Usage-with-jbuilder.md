@@ -18,8 +18,9 @@ Use gon with [Jbuilder](https://github.com/rails/jbuilder) as with [Rabl](https:
     json.posts @posts, :id, :title, :body
     ```
 
-  2. In your controller you should just call 'gon.jbuilder' - if your template in
-     default directory for action. In the other case - you still can use :template option.
+  2. In your controller you should just call 'gon.jbuilder' - if your template is in
+     the default directory for the action. In the other cases - you still can use `:template` option
+     to the `jbuilder` method.
 
     ``` ruby
     def index
