@@ -1,4 +1,4 @@
-Use gon with [Jbuilder](https://github.com/rails/jbuilder) templates. It's similar in use to the [Rabl integration](https://github.com/nesquena/rabl):
+Use gon with [Jbuilder](https://github.com/rails/jbuilder) templates. It's similar in use to the [Rabl](https://github.com/nesquena/rabl) integration:
 
   0. Add Jbuilder to the Gemfile before requiring gon, as gon checks the Jbuilder constant.
 
