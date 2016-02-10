@@ -56,5 +56,5 @@ alert(gon.comments)
 alert(gon.comments[0])
 ```
 
-P.s. If you didn't put include_gon tag in your html head area - it
+P.S. If you didn't put include_gon tag in your html head area - it
 wouldn't work. You can read about this in common usage above.
