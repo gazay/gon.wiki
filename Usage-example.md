@@ -5,8 +5,14 @@
 ``` erb
 <head>
   <title>some title</title>
-  <%= include_gon %>
+  <%= Gon::Base.render_data %>
   <!-- include your action js code -->
+  ...
+```
+
+For rails 3:
+``` erb
+  <%= include_gon %>
   ...
 ```
 
