@@ -22,12 +22,28 @@ Use gon with [Jbuilder](https://github.com/rails/jbuilder) templates. It's simil
      the default directory for the action. In the other cases - you still can use `:template` option
      to the `jbuilder` method.
 
+With default template location
+
     ``` ruby
     def index
       # some controller logic
       @posts = Post.all
 
       gon.jbuilder
+      # some controller logic
+    end
+    ```
+
+With custom template location
+
+    ``` ruby
+    def index
+      # some controller logic
+      @posts = Post.all
+
+      gon.jbuilder template: 'app/views/posts/myposts.json.jbuilder',
+      as: :my_posts
+
       # some controller logic
     end
     ```
