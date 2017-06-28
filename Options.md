@@ -135,7 +135,7 @@ To allow use with strict Content Security Policy (CSP) policies, a nonce can be 
 ``` erb
 <head>
   <title>some title</title>
-  <%= include_gon(:nonce => content_security_policy_style_nonce) %>
+  <%= include_gon(:nonce => content_security_policy_script_nonce) %>
   ...
 ```
 
