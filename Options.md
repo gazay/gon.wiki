@@ -125,3 +125,22 @@ Result:
 ``` html
 window.gon=...
 ```
+
+***
+
+### :nonce => "foo"
+
+To allow use with strict Content Security Policy (CSP) policies, a nonce can be provided. For example, to use with the [`secure_headers` gem](https://github.com/twitter/secureheaders) (which also adds the correct CSP HTTP header to the response):
+
+``` erb
+<head>
+  <title>some title</title>
+  <%= include_gon(:nonce => content_security_policy_style_nonce) %>
+  ...
+```
+
+Result:
+
+``` html
+<script nonce="jV3upIrd0elFqLdQfULAD4WZpNflCR8hSbb1wpah14o=">window.gon=...</script>
+```
