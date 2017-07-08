@@ -116,7 +116,6 @@ To pull json without script tag (kudos to @afa):
 <head>
   <title>some title</title>
   <script><%= include_gon(:need_tag => false) %></script>
-  <!-- include your action js code with 'serverExports' namespace -->
   ...
 ```
 
