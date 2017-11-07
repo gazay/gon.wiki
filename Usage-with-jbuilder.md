@@ -1,52 +1,50 @@
 Use gon with [Jbuilder](https://github.com/rails/jbuilder) templates. It's similar in use to the [Rabl](https://github.com/nesquena/rabl) integration:
 
-  0. Add Jbuilder to the Gemfile before requiring gon, as gon checks the Jbuilder constant.
+0. Add Jbuilder to the Gemfile before requiring gon, as gon checks the Jbuilder constant.
 
-    `Gemfile`
+`Gemfile`
+```ruby
+gem 'jbuilder'
+# ...
+gem 'gon'
+```
 
-    ```ruby
-    gem 'jbuilder'
-    ...
-    gem 'gon'
-    ```
+1. Create Jbuilder template.
 
-  1. Create Jbuilder template.
+`app/views/posts/index.json.jbuilder`
 
-    `app/views/posts/index.json.jbuilder`
+``` jbuilder
+json.posts @posts, :id, :title, :body
+```
 
-    ``` jbuilder
-    json.posts @posts, :id, :title, :body
-    ```
-
-  2. In your controller you should just call 'gon.jbuilder' - if your template is in
+2. In your controller you should just call 'gon.jbuilder' - if your template is in
      the default directory for the action. In the other cases - you still can use `:template` option
      to the `jbuilder` method.
 
 With default template location
 
-    ``` ruby
-    def index
-      # some controller logic
-      @posts = Post.all
+``` ruby
+def index
+  # some controller logic
+  @posts = Post.all
 
-      gon.jbuilder
-      # some controller logic
-    end
-    ```
+  gon.jbuilder
+  # some controller logic
+end
+```
 
 With custom template location
 
-    ``` ruby
-    def index
-      # some controller logic
-      @posts = Post.all
+``` ruby
+def index
+  # some controller logic
+  @posts = Post.all
 
-      gon.jbuilder template: 'app/views/posts/myposts.json.jbuilder',
-      as: :my_posts
+  gon.jbuilder template: 'app/views/posts/myposts.json.jbuilder', as: :my_posts
 
-      # some controller logic
-    end
-    ```
+  # some controller logic
+end
+```
 
 In javascript file for view of this action write call to your variable:
 
